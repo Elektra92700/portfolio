@@ -76,7 +76,7 @@ p {
 #contact {
   margin-top: 24px;
   padding: 24px;
-  background-color: #202744;
+  background: linear-gradient(135deg, #202b4d, #40235b);
   border-radius: 16px;
 }
 
@@ -86,7 +86,7 @@ p {
   margin: 0 0 12px;
 }
 
-#contact a,
+
 .bloc-veille a,
 .sommaire-veille a {
   color: #d8b4fe;
@@ -113,4 +113,47 @@ p {
 .sommaire-veille a:hover,
 .sommaire-veille a:focus-visible {
   text-decoration: underline;
+}
+.bouton-cv {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 14px;
+  border: 1px solid #d8b4fe;
+  border-radius: 8px;
+  color: #e9d5ff;
+  text-decoration: none;
+}
+
+.bouton-cv:hover,
+.bouton-cv:focus-visible {
+  background-color: #e9d5ff;
+  color: #251138;
+}
+#parcours {
+  margin-top: 24px;
+}
+
+#parcours h2,
+.parcours-carte h3 {
+  margin: 0 0 12px;
+}
+
+.parcours-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+}
+
+.parcours-carte {
+  padding: 24px;
+background: linear-gradient(135deg, #202b4d, #40235b);
+  border-radius: 16px;
+}
+
+.parcours-carte h3 {
+  color: #d8b4fe;
+}
+
+.parcours-diplome {
+  margin-top: 16px;
 }
