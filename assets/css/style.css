@@ -184,3 +184,20 @@ background: linear-gradient(135deg, #202b4d, #40235b);
     scroll-margin-top: 10rem;
   }
 }
+.badge-projet {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid #a78bfa;
+  border-radius: 999px;
+  background-color: rgba(216, 180, 254, 0.15);
+  color: #e9d5ff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.badges-projet {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
